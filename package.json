@@ -1,0 +1,16 @@
+{
+  "name": "dumroo-clinical-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "pipeline": "node scripts/run.js",
+    "serve": "node src/server.js",
+    "test:bad": "node src/tests/bad_inputs.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3"
+  }
+}
