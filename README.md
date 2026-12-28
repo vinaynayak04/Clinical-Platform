@@ -1,4 +1,4 @@
-# Dumroo Clinical Data Platform
+# Dumroo Clinical Data Platform ( Problem No. 3 )
 
 A reusable Node.js + Express + SQLite pipeline and query API for Dumroo Hackathon 2026 (Problem 3: Mini Clinical Data Platform). It streams the synthetic Coherent clinical CSV dataset, logs rejected rows with reasons, normalizes dates/drugs/units, pseudonymizes patient identifiers, and serves aggregate cohort counts with small-cell suppression (`< 10`).
 
